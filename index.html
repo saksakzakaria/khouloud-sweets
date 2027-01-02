@@ -45,7 +45,7 @@ const d=new Date();form.elements['يوم الطلبية'].min=new Date(d-d.getTi
 form.onsubmit=e=>{e.preventDefault();const data=new FormData(form);
 const t='طلبية جديدة\n'+[...data].filter(x=>x[0]!=='form-name'&&x[1]).map(x=>x[0]+': '+x[1]).join('\n');
 fetch('/',{method:'POST',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data).toString()}).catch(()=>{});
-const u='https://wa.me/213669135390?text='+encodeURIComponent(t);
+const u='https://wa.me/213777479193?text='+encodeURIComponent(t);
 $('wa').href=u;$('wa').hidden=false;$('msg').textContent='اضغط «إرسال» في واتساب لإكمال طلبك. إن لم يُفتح، استعمل الزر التالي.';
 location.href=u};
 </script></body></html>
